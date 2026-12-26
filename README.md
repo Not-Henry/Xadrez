@@ -124,10 +124,6 @@ O ponto principal é a validação: primeiro o programa lista para onde a peça 
 - [ ] Escrever testes automatizados
 - [ ] Fazer uma interface gráfica com Tkinter
 
-## 🤝 Contribuições
-
-Sugestões são bem-vindas! Abra uma *issue* ou envie um *pull request*.
-
 ## 👤 Autor
 
 **Matheus Henry** · [GitHub](https://github.com/Not-Henry)
