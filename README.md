@@ -130,4 +130,4 @@ Sugestões são bem-vindas! Abra uma *issue* ou envie um *pull request*.
 
 ## 👤 Autor
 
-**Seu Nome** · [GitHub](https://github.com/seu-usuario)
+**Matheus Henry** · [GitHub](https://github.com/Not-Henry)
